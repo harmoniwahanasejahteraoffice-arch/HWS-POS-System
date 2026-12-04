@@ -1,0 +1,6 @@
+{
+  "name": "KPT POS",
+  "description": "Aplikasi kasir Point of Sale (POS) dan manajemen backoffice lengkap untuk bisnis kuliner dan ritel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
